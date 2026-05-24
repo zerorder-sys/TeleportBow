@@ -1,0 +1,14 @@
+name: TeleportBow
+version: '1.0'
+
+main: com.joel.plug.teleportBow.TeleportBow
+api-version: '1.21'
+commands:
+  giveTpBow:
+    usage: /<command>
+    permission: tpbow.givebow
+
+permissions:
+  tpbow.givebow:
+    default: op
+

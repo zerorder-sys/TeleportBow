@@ -1,0 +1,8 @@
+give-on-join: true
+bow-name: "&f&l[&a&lTeleport Bow&f&l]"
+bow-description:
+  - "&6&lShoot your shot"
+  - "&6and get Teleported!"
+teleported-message: "&aYou got teleported!"
+give-message: "&4The tp bow is given"
+lobby-world: "spawn"
