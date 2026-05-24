@@ -9,6 +9,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 public final class TeleportBow extends JavaPlugin {
     public final NamespacedKey TPBOWKEY = new NamespacedKey(this, "tpbow");
 
+    //hellna
     @Override
     public void onEnable() {
 
